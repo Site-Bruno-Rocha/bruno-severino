@@ -21,8 +21,9 @@ const getPostDate = (post: BlogCardPost) => {
   return (post.published_at ?? post.created_at).slice(0, 10);
 };
 
+// Data só com dia ("AAAA-MM-DD") é lida em UTC e cai no dia anterior no Brasil.
 const formatPostDate = (post: BlogCardPost) =>
-  new Date(getPostDate(post)).toLocaleDateString("pt-BR", {
+  new Date("date" in post ? `${post.date}T12:00:00` : post.published_at ?? post.created_at).toLocaleDateString("pt-BR", {
     day: "2-digit",
     month: "long",
     year: "numeric",
