@@ -14,15 +14,15 @@ const InstagramIcon = ({ size = 12 }: { size?: number }) => (
 
 /* ── Mobile nav (drawer) ── */
 const mobileNavLinks = [
-  { href: "#sobre", label: "Sobre Mim" },
-  { href: "#servicos", label: "Serviços" },
-  { href: "#abordagem", label: "Abordagem" },
-  { href: "#atendimento", label: "Atendimento" },
-  { href: "#avaliacoes", label: "Avaliações" },
-  { href: "#blog", label: "Blog" },
-  { href: "#faq", label: "Dúvidas" },
-  { href: "#agendar", label: "Agendar" },
-  { href: "#contato", label: "Contato" },
+  { href: "/#sobre", label: "Sobre Mim" },
+  { href: "/#servicos", label: "Serviços" },
+  { href: "/#abordagem", label: "Abordagem" },
+  { href: "/#atendimento", label: "Atendimento" },
+  { href: "/#avaliacoes", label: "Avaliações" },
+  { href: "/#blog", label: "Blog" },
+  { href: "/#faq", label: "Dúvidas" },
+  { href: "/#agendar", label: "Agendar" },
+  { href: "/#contato", label: "Contato" },
 ];
 
 /* ── Desktop grouped nav ── */
@@ -49,21 +49,21 @@ const desktopNav: DesktopNavEntry[] = [
   {
     label: "Sobre",
     items: [
-      { href: "#sobre", label: "Sobre Mim" },
-      { href: "#servicos", label: "Serviços" },
-      { href: "#abordagem", label: "Abordagem" },
+      { href: "/#sobre", label: "Sobre Mim" },
+      { href: "/#servicos", label: "Serviços" },
+      { href: "/#abordagem", label: "Abordagem" },
     ],
   },
-  { href: "#atendimento", label: "Atendimento" },
+  { href: "/#atendimento", label: "Atendimento" },
   {
     label: "Conteúdo",
     items: [
-      { href: "#avaliacoes", label: "Avaliações" },
-      { href: "#blog", label: "Blog" },
-      { href: "#faq", label: "Dúvidas" },
+      { href: "/#avaliacoes", label: "Avaliações" },
+      { href: "/#blog", label: "Blog" },
+      { href: "/#faq", label: "Dúvidas" },
     ],
   },
-  { href: "#contato", label: "Contato" },
+  { href: "/#contato", label: "Contato" },
 ];
 
 /* ── Dropdown component ── */
@@ -231,7 +231,7 @@ const Header = () => {
               )
             )}
             <div className="ml-3">
-              <CTAButton href="#agendar" size="sm">
+              <CTAButton href="/#agendar" size="sm">
                 Agendar sessão
               </CTAButton>
             </div>
@@ -297,7 +297,7 @@ const Header = () => {
                 </a>
               ))}
               <div className="pt-5">
-                <CTAButton href="#agendar" className="w-full justify-center" onClick={handleNavClick}>
+                <CTAButton href="/#agendar" className="w-full justify-center" onClick={handleNavClick}>
                   Agendar sessão
                 </CTAButton>
               </div>
