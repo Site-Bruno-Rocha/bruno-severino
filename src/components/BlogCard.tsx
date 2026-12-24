@@ -32,7 +32,7 @@ const formatPostDate = (post: BlogCardPost) =>
 const BlogCard = ({ post, onClick }: BlogCardProps) => {
   return (
     <article
-      className="group border border-border/50 rounded-2xl bg-card/50 p-6 hover:bg-card hover-lift flex flex-col"
+      className="group border border-border/50 rounded-2xl bg-card/50 p-6 hover:bg-card hover-lift flex flex-col h-full"
       aria-label={post.title}
     >
       <div className="flex items-center justify-between mb-3 gap-3">

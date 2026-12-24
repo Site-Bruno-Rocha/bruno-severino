@@ -303,7 +303,7 @@ const BlogPreviewSection = () => {
         ) : (
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
             {displayPosts.map((post) => (
-              <div key={post.id}>
+              <div key={post.id} className="h-full">
                 <BlogCard post={post} onClick={() => navigate(`/blog/${post.slug}`)} />
               </div>
             ))}
