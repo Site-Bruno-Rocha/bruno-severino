@@ -201,7 +201,7 @@ const Header = () => {
         <div className="max-w-6xl mx-auto px-6 h-full flex items-center justify-between">
           {/* Logo + CRP */}
           <a
-            href="#inicio"
+            href="/#inicio"
             className="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded shrink-0"
             aria-label="Bruno Rocha • Psicólogo (Psicanálise)"
           >
